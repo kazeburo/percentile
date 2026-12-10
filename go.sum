@@ -8,8 +8,8 @@ github.com/mackerelio/checkers v0.2.1 h1:vRXzAT+CEyaLjSrHVxKUBjyWq1kfo8QcI8ZoSKZ
 github.com/mackerelio/checkers v0.2.1/go.mod h1:CW3k/5bvHhxDrfKgWvMvNH0R51zco141ZVxlI7o/KAc=
 github.com/monitoring-forge/flagrun v0.0.11 h1:zSjvW6LBBj3GrUe66bYP+WI3hLSU/PERg2ia9DCDEe0=
 github.com/monitoring-forge/flagrun v0.0.11/go.mod h1:3qfrE7RtHTdoQc1YVc2SyGimpRkyLFVLe6dfwpU8uoQ=
-github.com/monitoring-forge/linebuf v0.0.2 h1:GSQT2w2jNetJ6WyB5TSTjKMQOM/vJLogl+ea94zwbcE=
-github.com/monitoring-forge/linebuf v0.0.2/go.mod h1:BLHaHO+aObF7j1DqnqGHAxpbfQEKRNUl5W8NrA3LFiw=
+github.com/monitoring-forge/linebuf v0.0.3 h1:sRWPnK2gnH80PU/4mpDNpKZ1AdXVlgmjhnxRyBQc5dI=
+github.com/monitoring-forge/linebuf v0.0.3/go.mod h1:OJU5n74ey32u1agLYg0y9ZCWDrPvVx6Y+PkJzcJ5Hf8=
 github.com/monitoring-forge/ltsvparser v0.2.9 h1:wvIM67xmZBDNIcLAR0J05+rAt3lia2eQ8jtW2ci8Hvs=
 github.com/monitoring-forge/ltsvparser v0.2.9/go.mod h1:kbNExT98jYMhQE5wphmq2avnuxEorZL/CfDKIUuyimE=
 github.com/monitoring-forge/sampdo v0.0.4 h1:zdowfYjKsTfluKOh/pgyzqal8oy7w7vW6R0WxJfP/3I=
@@ -18,7 +18,7 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
 go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
-golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
-golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
+golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
+golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
 golang.org/x/term v0.48.0 h1:G6UU1eiSB8nl3DzeUGt7Mg+2SctI8tPS6Z5/mBt6cOk=
 golang.org/x/term v0.48.0/go.mod h1:BRDLHCZr2SUjIeBHHpRyQeC9xzSAVbzY2rvKgafnHf4=
